@@ -23,7 +23,7 @@
 大きなテーマとして、「サーバにデータ保存する」をやります。
 
 # 事前準備
-お持ちのmacにMac AppStoreにて、xcode8.3.1のダウンロードをお願い致します。
+お持ちのmacにMac AppStoreにて、xcode9.0以上のダウンロードをお願い致します。
 https://itunes.apple.com/jp/app/xcode/id497799835?mt=12
 
 # FAQ
